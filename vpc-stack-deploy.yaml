@@ -1,0 +1,3 @@
+template-file-path: VPC_With_Managed_NAT_And_Private_Subnet.yaml
+parameters: {}
+tags: {}
